@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","5723","打开后台页面","chromium","Mon Jan 26 04:02:47 UTC 2026","passed","Mon Jan 26 04:02:52 UTC 2026","后台管理","features/admin.feature.spec.js","",""
+"","30113","打开后台页面","Microsoft Edge","Mon Jan 26 04:02:47 UTC 2026","passed","Mon Jan 26 04:03:17 UTC 2026","后台管理","features/admin.feature.spec.js","",""
